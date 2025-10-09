@@ -1,0 +1,5 @@
+Select top (1000)[JegyID]
+,[DiakID]
+,[Tantargy]
+,[Jegy]
+From [join_gyak].[dbo].[Jegyek]
